@@ -4,4 +4,4 @@ Manual de usuario
 
 
 ### Para mayor información
-Escríbeme aquí
+Escríbeme [aquí](www.google.es)
